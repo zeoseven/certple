@@ -1,0 +1,32 @@
+@import url("./styles/theme.css");
+@import url("./styles/fonts.css");
+
+
+
+* {
+    scrollbar-width: thin;
+}
+
+html {
+    background-color: var(--background);
+}
+
+body {
+    min-height: 100dvh;
+    font-family: "Geist", system-ui;
+}
+
+::selection {
+    color: #fff;
+    background-color: #0c0;
+}
+
+:target {
+    scroll-margin-top: 10vh;
+}
+
+
+
+.text-balance {
+    text-wrap: balance;
+}

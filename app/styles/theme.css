@@ -1,0 +1,101 @@
+@import "tailwindcss";
+@import "@heroui/styles";
+
+
+
+/* X-CSS-START */
+
+:root {
+    --font-mono: "Geist Mono", monospace;
+}
+
+/* X-CSS-END */
+
+
+
+/*
+ * HeroUI Theme Customization
+ * Add this to your global.css after importing @heroui/styles
+ * Only includes variables users need to customize
+ * @see https://heroui.com/docs/react/getting-started/theming
+ */
+
+:root,
+.light,
+.default,
+[data-theme="light"],
+[data-theme="default"] {
+    /* Theme Colors (Light Mode) */
+    --accent: oklch(62.04% 0.1950 143.61);
+    --accent-foreground: oklch(99.11% 0 0);
+    --background: oklch(97.02% 0.0000 143.61);
+    --border: oklch(90.00% 0.0000 143.61);
+    --danger: oklch(65.32% 0.2328 12.51);
+    --danger-foreground: oklch(99.11% 0 0);
+    --default: oklch(94.00% 0.0000 143.61);
+    --default-foreground: oklch(21.03% 0.0059 143.61);
+    --field-background: oklch(100.00% 0.0000 143.61);
+    --field-border: transparent;
+    --field-foreground: oklch(21.03% 0.0000 143.61);
+    --field-placeholder: oklch(55.17% 0.0000 143.61);
+    --focus: oklch(62.04% 0.1950 143.61);
+    --foreground: oklch(21.03% 0.0000 143.61);
+    --muted: oklch(55.17% 0.0000 143.61);
+    --overlay: oklch(100.00% 0.0000 143.61);
+    --overlay-foreground: oklch(21.03% 0.0000 143.61);
+    --scrollbar: oklch(87.10% 0.0000 143.61);
+    --segment: oklch(100.00% 0.0000 143.61);
+    --segment-foreground: oklch(21.03% 0.0000 143.61);
+    --separator: oklch(92.00% 0.0000 143.61);
+    --success: oklch(73.29% 0.1935 137.58);
+    --success-foreground: oklch(21.03% 0.0059 137.58);
+    --surface: oklch(100.00% 0.0000 143.61);
+    --surface-foreground: oklch(21.03% 0.0000 143.61);
+    --surface-secondary: oklch(95.24% 0.0000 143.61);
+    --surface-secondary-foreground: oklch(21.03% 0.0000 143.61);
+    --surface-tertiary: oklch(93.73% 0.0000 143.61);
+    --surface-tertiary-foreground: oklch(21.03% 0.0000 143.61);
+    --warning: oklch(78.19% 0.1585 59.10);
+    --warning-foreground: oklch(21.03% 0.0059 59.10);
+
+    /* Border Radius */
+    --radius: 0.25rem;
+    --field-radius: 0.25rem;
+}
+
+.dark,
+[data-theme="dark"] {
+    color-scheme: dark;
+    /* Theme Colors (Dark Mode) */
+    --accent: oklch(62.04% 0.1950 143.61);
+    --accent-foreground: oklch(99.11% 0 0);
+    --background: oklch(12.00% 0.0000 143.61);
+    --border: oklch(28.00% 0.0000 143.61);
+    --danger: oklch(59.40% 0.1967 11.40);
+    --danger-foreground: oklch(99.11% 0 0);
+    --default: oklch(27.40% 0.0000 143.61);
+    --default-foreground: oklch(99.11% 0 0);
+    --field-background: oklch(21.03% 0.0000 143.61);
+    --field-border: transparent;
+    --field-foreground: oklch(99.11% 0.0000 143.61);
+    --field-placeholder: oklch(70.50% 0.0000 143.61);
+    --focus: oklch(62.04% 0.1950 143.61);
+    --foreground: oklch(99.11% 0.0000 143.61);
+    --muted: oklch(70.50% 0.0000 143.61);
+    --overlay: oklch(21.03% 0.0000 143.61);
+    --overlay-foreground: oklch(99.11% 0.0000 143.61);
+    --scrollbar: oklch(70.50% 0.0000 143.61);
+    --segment: oklch(39.64% 0.0000 143.61);
+    --segment-foreground: oklch(99.11% 0.0000 143.61);
+    --separator: oklch(25.00% 0.0000 143.61);
+    --success: oklch(73.29% 0.1935 137.58);
+    --success-foreground: oklch(21.03% 0.0059 137.58);
+    --surface: oklch(21.03% 0.0000 143.61);
+    --surface-foreground: oklch(99.11% 0.0000 143.61);
+    --surface-secondary: oklch(25.70% 0.0000 143.61);
+    --surface-secondary-foreground: oklch(99.11% 0.0000 143.61);
+    --surface-tertiary: oklch(27.21% 0.0000 143.61);
+    --surface-tertiary-foreground: oklch(99.11% 0.0000 143.61);
+    --warning: oklch(82.03% 0.1388 63.11);
+    --warning-foreground: oklch(21.03% 0.0059 63.11);
+}
