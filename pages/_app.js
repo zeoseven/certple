@@ -20,11 +20,10 @@ export default function ({ Component, pageProps }) {
 
     useEffect(() => {
 
-        if (window.location.hostname == "certple.zeoseven.com") {
+        if (window.location.hostname == "v2.certple.zeoseven.com") {
             const script = document.createElement("script");
             script.src = "https://cores-pub.zeoseven.com/main.js";
-            script.defer = true;
-            document.body.appendChild(script);
+            document.head.appendChild(script);
         };
 
         window.innerWidth < mdBreakpoint && setNavbarDisplay("d-none");
