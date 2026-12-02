@@ -1,7 +1,6 @@
 import { Card, Link, Typography } from "@heroui/react";
 
 import { PageHeader } from "@/components/page-header";
-import packageData from "@/package.json";
 
 export const metadata = {
     title: "关于 Certple"

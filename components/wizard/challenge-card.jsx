@@ -85,12 +85,12 @@ export function ChallengeCard({ authorization, onSelect, disabled }) {
                 {selected?.type === "dns-01" ? (
                     <div className="space-y-3 rounded-xl bg-surface-secondary/60 p-3">
                         <CopyRow
-                            label="TXT 主机记录"
+                            label="TXT 主机记录（名称）"
                             value={`_acme-challenge.${identifier}`}
                         />
                         <CopyRow
                             href={`https://dns.alidns.com/resolve?type=16&name=_acme-challenge.${encodeURIComponent(identifier)}`}
-                            label="TXT 记录值"
+                            label="TXT 记录值（内容）"
                             value={selected.authTxtSHA256}
                         />
                     </div>

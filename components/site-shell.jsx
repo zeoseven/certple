@@ -115,12 +115,14 @@ function SidebarFooter() {
                 </span>
                 <ArrowUpRightFromSquare />
             </SidebarFooterItem>
-            <SidebarFooterItem href="https://v2.certple.zeoseven.com">
-                <span className="flex items-center gap-3">
-                    <ArrowShapeTurnUpLeft />
-                    返回 2.x
-                </span>
-            </SidebarFooterItem>
+            {process.env.NEXT_PUBLIC_DEMO == "true" && (
+                <SidebarFooterItem href="https://v2.certple.zeoseven.com">
+                    <span className="flex items-center gap-3">
+                        <ArrowShapeTurnUpLeft />
+                        返回 2.x
+                    </span>
+                </SidebarFooterItem>
+            )}
         </div>
     );
 }

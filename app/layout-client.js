@@ -5,7 +5,6 @@ import { Toast } from "@heroui/react";
 
 
 
-
 export function ToastProvider() {
     return (
         <Toast.Provider />
@@ -19,7 +18,7 @@ export const LayoutClientScript = () => {
 
     useEffect(() => {
 
-        if (window.location.hostname == "certple.zeoseven.com" && !loadCores) {
+        if (process.env.NEXT_PUBLIC_DEMO == "true" && !loadCores) {
             loadCores = true;
             const script = document.createElement("script");
             script.src = "https://cores-pub.zeoseven.com/main.js";

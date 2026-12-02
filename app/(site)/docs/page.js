@@ -141,7 +141,7 @@ export default function DocsPage() {
                     <Section id="数据与隐私" title="数据与隐私">
                         <p>
                             Certple 没有后端。域名、邮箱、账户私钥、证书和私钥都只保存在当前浏览器的
-                            localStorage 中，并直接发送给所选 ACME 服务。清除浏览器数据会同时清除这些内容，
+                            localStorage 中，并直接发送给 ACME 服务。清除浏览器数据会同时清除这些内容，
                             请在「设置」中定期导出备份。
                         </p>
                     </Section>
